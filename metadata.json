@@ -1,0 +1,6 @@
+{
+  "name": "Smart Pill Box",
+  "description": "Smart Pill Box สำหรับผู้สูงอายุและผู้ดูแล ช่วยติดตามและสรุปพฤติกรรมการรับประทานยาด้วยระบบ AI Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
